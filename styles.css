@@ -1,0 +1,55 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+.contenedor{
+    width:80%;
+    margin:auto;
+    background:white;
+}
+
+.top{
+    background:#333;
+    color:white;
+    padding:20px;
+}
+
+.menu{
+    background:#555;
+    padding:10px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+}
+
+.contenido{
+    display:flex;
+}
+
+.lateral{
+    width:30%;
+    background:#ddd;
+    padding:20px;
+}
+
+.principal{
+    width:70%;
+    padding:20px;
+}
+
+.producto{
+    border:1px solid #ccc;
+    margin-bottom:20px;
+    padding:15px;
+}
+
+.pie{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
